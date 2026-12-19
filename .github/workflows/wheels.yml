@@ -60,7 +60,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
       - name: The build must not have written into the source tree
         run: git diff --exit-code
         shell: bash
